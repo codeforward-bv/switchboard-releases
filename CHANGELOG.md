@@ -8,6 +8,14 @@ The version source of truth is `src-tauri/tauri.conf.json`.
 
 ## [Unreleased]
 
+## [1.0.0-beta.16] - 2026-11-26
+
+### Changed
+
+- **Crash reports go to Codeforward's own Bugsink** at `bugsink.codeforward.nl`
+  instead of Sentry.io. What a report contains is unchanged: error type,
+  message, stack frames, release and OS, never terminal content.
+
 ## [1.0.0-beta.15] - 2026-10-08
 
 ### Fixed
@@ -397,6 +405,7 @@ Initial release.
   with a direct `proc_pidinfo(PROC_PIDVNODEPATHINFO)` FFI call, so session
   cwds refresh correctly and restore no longer reverts to the spawn default.
 
+[1.0.0-beta.16]: https://github.com/codeforward-bv/switchboard-releases/releases/tag/v1.0.0-beta.16
 [1.0.0-beta.15]: https://github.com/codeforward-bv/switchboard-releases/releases/tag/v1.0.0-beta.15
 [1.0.0-beta.14]: https://github.com/codeforward-bv/switchboard-releases/releases/tag/v1.0.0-beta.14
 [1.0.0-beta.13]: https://github.com/codeforward-bv/switchboard-releases/releases/tag/v1.0.0-beta.13

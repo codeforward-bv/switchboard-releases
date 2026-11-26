@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0-beta.15",
-  "notes": "### Fixed\n\n- **\"Switchboard is damaged and can't be opened\" on a fresh install.** Only\n  the executable carried a signature, so a downloaded app failed macOS's\n  signature check outright. The whole app is now signed. It is still not\n  notarized, so the first launch needs **System Settings → Privacy & Security\n  → Open Anyway** once; updates install without asking.",
-  "pub_date": "2026-10-08T14:41:05.879Z",
+  "version": "1.0.0-beta.16",
+  "notes": "### Changed\n\n- **Crash reports go to Codeforward's own Bugsink** at `bugsink.codeforward.nl`\n  instead of Sentry.io. What a report contains is unchanged: error type,\n  message, stack frames, release and OS, never terminal content.",
+  "pub_date": "2026-11-26T12:49:09.543Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUU3Yld3ZUIzSjJtNVl0aW9WdHRIeE0vd1ltdUpobmljWkVlekkrYjdwWlFpZzFOOGp6dFhNOW0rUkJ0RGpnQVdTWlZmaldDSHhXRCtTRUJIMmNSNmxQdWNLcmt0YUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNDcwNDY1CWZpbGU6U3dpdGNoYm9hcmQuYXBwLnRhci5negp1QXYrUlhlTmxhdHVldnR6N3JNUDJQaWdzY2FLeWlORHJnQ1ZLSUVmU0ROcEFpdGhqbnE0b3V6b1hHa2M5WlB3SEFIamhkSUgyZ0YvS3ZyMmcrNHlEdz09Cg==",
-      "url": "https://github.com/codeforward-bv/switchboard-releases/releases/download/v1.0.0-beta.15/Switchboard.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTUU3Yld3ZUIzSjNNbFcyS0kydG5QNnptQ3N2WDNwcGxZWTBKZmVoRUxRSzRKaXUvYVEyeWZ1V1JJRC8zVGZDRG1PbjJCQkE0a3h6SzRQdE40TmNUVUN1Q1drVDIwS2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Njk3MzQ5CWZpbGU6U3dpdGNoYm9hcmQuYXBwLnRhci5nego1aXlRMVZXVUk3YXFlMFk1STZXeUFuUWxTMDRIN0pHaUV0dXB6d3d1MTMxL09YNHp1c09SU1BVeFc4a0dxM3ZqMzFjLzUwQzVTMUxDeHFCRDY4c0RBZz09Cg==",
+      "url": "https://github.com/codeforward-bv/switchboard-releases/releases/download/v1.0.0-beta.16/Switchboard.app.tar.gz"
     }
   }
 }
